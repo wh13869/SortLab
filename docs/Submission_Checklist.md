@@ -73,19 +73,13 @@ git config user.email "你的真实邮箱"
 
 ### 3.3 远程仓库
 
-1. 在 GitHub 或 Gitee 新建空仓库 `SortLab`。
-2. 不要勾选“初始化 README/.gitignore/License”。
-3. 按 [docs/Git_Workflow.md](Git_Workflow.md) 第 6 节推送：
+仓库已创建并推送：
 
-   ```powershell
-   git remote add origin <你的仓库地址>
-   git push -u origin main
-   git push origin --all
-   git push origin --tags
-   ```
+- GitHub：<https://github.com/wh13869/SortLab>
+- 已推送 `main`、所有功能分支和标签 `v1.0.0`
+- PR 记录见仓库的 **Pull requests** 页面
 
-4. 如果仓库设为私有，给任课教师添加访问权限。
-5. 如果老师要求 PR 记录，按 `Git_Workflow.md` 第 6.3 节在平台上创建一次真实的 PR 并合并。
+如果后续需要重新推送或修改远程地址，按 [docs/Git_Workflow.md](Git_Workflow.md) 第 6 节操作。如果老师要求私有仓库，请在仓库 Settings 中改为 Private，并在 Settings → Collaborators 中添加任课教师。
 
 ### 3.4 选题审核
 
