@@ -45,7 +45,7 @@ from .theme import (
 )
 
 APP_TITLE = "SortLab · 排序算法可视化演示器"
-WINDOW_WIDTH = 1280
+WINDOW_WIDTH = 1240
 WINDOW_HEIGHT = 800
 WINDOW_X = 80
 WINDOW_Y = 60
