@@ -2,7 +2,7 @@
 
 > 项目：SortLab 排序算法可视化演示器  
 > 使用工具：DeepSeek Harness（主）、VS Code 中的 Claude Code / DeepSeek Harness 扩展（辅助）  
-> 记录人：SortLab 小组（吴昊整理）  
+> 记录人：吴昊、李沐儿  
 > 说明：以下内容是小组在开发过程中与 AI 对话的代表性记录，AI 原始输出为关键片段节选，人工修改部分为实际合入代码前的改动。
 
 ---
