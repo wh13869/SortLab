@@ -82,7 +82,7 @@ main
 * 1fd5032 chore: 初始化 SortLab 仓库与基础配置
 ```
 
-> 以上历史截至冲突解决提交 `ae44a89`；本文档和 `docs/Submission_Checklist.md` 在后续一个文档提交中加入，所以当前 `git log` 的最新提交会比上表多一条 `docs(git): ...`。
+> 以上历史截至冲突解决提交 `ae44a89`；本文档和 `docs/Submission_Checklist.md` 在后续文档提交中加入，因此当前 `git log` 的最顶端还会多出 `docs(git): ...` 提交。
 
 ---
 
