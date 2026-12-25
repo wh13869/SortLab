@@ -217,8 +217,9 @@ if a[j] > a[j + 1]:
 - `feature/ui`：Tkinter 界面与动画
 - `docs/delivery`：README、AI 提示词记录、课堂演示脚本
 - `feature/ui-window-a` / `feature/ui-window-b`：制造并解决一次窗口参数合并冲突
+- `pr/ci-docs`：添加 GitHub Actions 单元测试工作流（GitHub PR #1）
 
-完整的分支、提交、合并和冲突解决记录见 [docs/Git_Workflow.md](docs/Git_Workflow.md)。最终提交前的检查项见 [docs/Submission_Checklist.md](docs/Submission_Checklist.md)。
+完整的分支、提交、合并和冲突解决记录见 [docs/Git_Workflow.md](docs/Git_Workflow.md)。GitHub 上的 PR #1 已合并：<https://github.com/wh13869/SortLab/pull/1>。最终提交前的检查项见 [docs/Submission_Checklist.md](docs/Submission_Checklist.md)。
 
 ---
 

@@ -86,9 +86,9 @@ main
 
 ---
 
-## 4. PR / 合并记录
+## 4. 本地合并记录与 GitHub PR
 
-下表把每次分支合并视为一次 Pull Request 合并（本地历史中保留合并提交；远程仓库的 PR 记录需在 GitHub/Gitee 上创建，见第 6 节）：
+下表 #1—#6 是本地 `merge --no-ff` 的合并记录；GitHub 上的实际 Pull Request 见 4.1。
 
 | PR | 分支 | 合并提交 | 主要内容 | 状态 |
 | --- | --- | --- | --- | --- |
@@ -99,7 +99,13 @@ main
 | #5 | `feature/ui-window-a` | `06bcd81` | 冲突演练分支 A：窗口宽度 1260 | 已合并 |
 | #6 | `feature/ui-window-b` | `ae44a89` | 冲突演练分支 B：窗口宽度 1240 | 已合并，冲突后统一为 1280 |
 
-> 说明：本地的 `merge --no-ff` 提交保留了分支合并关系。若课程要求代码托管平台上必须看到 PR 页面，请在推送后按第 6 节在 GitHub/Gitee 上创建 PR；本仓库的 `main` 已包含最终代码，可以直接作为最终版本。
+> 说明：本地的 `merge --no-ff` 提交保留了分支合并关系。GitHub 上的实际 PR #1 已合并，见 4.1；本地合并记录和 GitHub PR 共同构成团队协作证据。
+
+### 4.1 GitHub Pull Request
+
+| PR | 分支 | 标题 | 合并提交 | 状态 |
+| --- | --- | --- | --- | --- |
+| [#1](https://github.com/wh13869/SortLab/pull/1) | `pr/ci-docs` | ci: 添加 GitHub Actions 单元测试工作流 | `b3b6c93` | 已合并，CI 检查通过 |
 
 ---
 
@@ -193,8 +199,8 @@ WINDOW_WIDTH = 1240
 ```powershell
 cd SortLab
 
-# 把下面的 URL 换成你的仓库地址
-git remote add origin https://github.com/<你的用户名>/SortLab.git
+# 当前远程仓库（已配置）
+git remote add origin https://github.com/wh13869/SortLab.git
 
 # 推送 main
 git push -u origin main
@@ -214,21 +220,28 @@ https://gitee.com/<你的用户名>/sortlab.git
 
 ### 6.3 创建 PR 记录
 
-本地 `main` 已经包含所有合并结果。如果老师要求平台上必须能看到 PR 页面，可以任选一种方式：
+GitHub 上已经创建并合并了第一个真实 PR：
 
-- **方式 A（推荐，最省事）**：在平台创建 PR 时，用 `feature/*` 分支作为源分支、`main` 作为目标分支。由于本地已经合并，平台可能提示“没有差异”，此时可以：
-  1. 在远程创建一条新的小分支，例如 `docs/final-checklist`，做一点文档补充；
-  2. 用这条分支发起 PR 并合并，平台上就会留下 PR 记录。
-- **方式 B**：把本地 `main` 作为初始导入，后续让每位成员在自己的分支上提交小改动，再创建 PR。这样 PR 记录最真实。
+- PR #1：<https://github.com/wh13869/SortLab/pull/1>
+- 标题：`ci: 添加 GitHub Actions 单元测试工作流`
+- 源分支：`pr/ci-docs`，目标分支：`main`
+- 合并提交：`b3b6c93`
+- CI：GitHub Actions 单元测试检查通过
 
-> 需要说明：本地仓库的 `merge --no-ff` 提交已经证明了分支合并和冲突解决过程；如果课程评分必须检查平台的 PR 页面，请务必在推送后完成一次真实的 PR 创建与合并。
+后续如果还需要 PR，可以按以下流程：
+
+1. `git checkout -b feature/xxx`
+2. 提交并推送分支
+3. 在 GitHub 上新建 PR，选择 `main` 作为目标分支
+4. 等待检查通过，点击 Merge pull request
+5. 本地执行 `git checkout main && git pull origin main` 同步
 
 ### 6.4 检查远程仓库
 
 推送后打开仓库，确认：
 
 - `main` 分支包含 `main.py`、`sortlab/`、`tests/`、`docs/`、`Project_Requirements_and_Design.md`、`AI_Prompts_Log.md`、`README.md`。
-- 分支列表能看到 `feature/algorithms`、`feature/ui`、`docs/requirements`、`docs/delivery`、`feature/ui-window-a`、`feature/ui-window-b`。
+- 分支列表能看到 `feature/algorithms`、`feature/ui`、`docs/requirements`、`docs/delivery`、`feature/ui-window-a`、`feature/ui-window-b`、`pr/ci-docs`。
 - 网络克隆后能运行：
 
   ```powershell
