@@ -146,7 +146,8 @@ SortLab/
 ├─ docs/
 │  ├─ images/                      # 截图与架构图
 │  ├─ Git_Workflow.md              # 分支、提交、合并与冲突记录
-│  └─ Classroom_Demo.md            # 课堂演示脚本
+│  ├─ Classroom_Demo.md            # 课堂演示脚本
+│  └─ Submission_Checklist.md      # 最终提交检查清单
 ├─ tools/
 │  ├─ capture_window.ps1           # 高清窗口截图脚本
 │  └─ make_architecture_diagram.py # 架构图生成脚本
@@ -156,6 +157,8 @@ SortLab/
 ├─ .gitignore
 └─ requirements.txt
 ```
+
+> `tools/make_architecture_diagram.py` 仅用于生成文档架构图，运行它需要 Pillow；运行主程序和测试不需要任何第三方依赖。
 
 ---
 
@@ -218,7 +221,7 @@ if a[j] > a[j + 1]:
 - `docs/delivery`：README、AI 提示词记录、课堂演示脚本
 - `feature/ui-window-a` / `feature/ui-window-b`：制造并解决一次窗口参数合并冲突
 
-完整的分支、提交、合并和冲突解决记录见 [docs/Git_Workflow.md](docs/Git_Workflow.md)。
+完整的分支、提交、合并和冲突解决记录见 [docs/Git_Workflow.md](docs/Git_Workflow.md)。最终提交前的检查项见 [docs/Submission_Checklist.md](docs/Submission_Checklist.md)。
 
 ---
 
