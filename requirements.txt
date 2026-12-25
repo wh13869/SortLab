@@ -1,0 +1,2 @@
+# 本项目仅使用 Python 标准库（含 Tkinter），无第三方运行时依赖。
+# 运行环境：Python 3.10 及以上（Windows 自带 Tkinter）。
